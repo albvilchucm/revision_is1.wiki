@@ -1,19 +1,10 @@
 # Revisión técnica formal del proyecto (wiki)
 
-**Producto revisado:** wiki del repositorio del grupo revisado (proyecto *Shelfie*), con estos archivos:
+**Producto revisado:** wiki del repositorio del grupo revisado (proyecto *Shelfie*).
 
-- `Backlog.md`: 61 historias de usuario en 11 bloques, más la tabla final de tamaño y prioridad.
-- `Gestión-de-riesgos.md`: plan RSGR con 12 riesgos.
-- `Sprint-Planning.md`: planificación de los sprints 1 a 4.
-- `Sprint-Review.md`: revisiones de los sprints 1 a 3.
-- `Sprint-Retrospective.md`: retrospectivas de los sprints 1 a 3.
-- `Daily-Scrum.md`: 16 entradas, del 06/10 al 18/11.
+**Revisores:** Andrés Cuevas y Alberto Vilches
 
-**Alcance:** se revisa la documentación. No se ha revisado el código.
-
-**Criterios aplicados:** guía de revisión de proyectos de Ingeniería del Software I (UCM), IEEE 830 (SRS), análisis y gestión del riesgo (Boehm, SQAS-SEI, plan RSGR, IEEE 1540), estimación y métricas, planificación con el proceso unificado y plan de proyecto (Pressman, IEEE 1058).
-
-**Resumen:** 43 problemas: **8 graves**, **32 moderados** y **3 leves**. Índice de errores sin normalizar (pesos 10/3/1): 179.
+**Resumen:** 43 problemas: **8 graves**, **32 moderados** y **3 leves**.
 
 | Apartado | Graves | Moderados | Leves | Total |
 |---|---|---|---|---|
@@ -23,18 +14,11 @@
 | D. Planificación (PL) | 2 | 7 | 0 | 9 |
 | **Total** | **8** | **32** | **3** | **43** |
 
-**Aspectos bien resueltos:**
-
-- *Historias:* formato "Como… quiero… para…", identificadores únicos, criterios de aceptación, INVEST, tamaño y prioridad justificados en cada historia.
-- *Riesgos:* enfoque preventivo y estructura RSGR completa (reducción, supervisión y gestión) por riesgo. Se clasifican por tipo y se priorizan por probabilidad × impacto. La lista se ha actualizado con la experiencia real de tres sprints (se han añadido R11 y R12 y se han recalculado probabilidades). La exclusión de riesgos de negocio está justificada.
-- *Planificación y seguimiento:* cada sprint tiene objetivo, historias con criterios, reparto por persona con tareas y dependencias (sprints 1 a 3), cronograma y definición de hecho (sprints 1 y 2). Las revisiones separan lo completado, lo no completado y las incidencias. Las retrospectivas tienen un formato estable y reconocen sus propios fallos con honestidad.
-- *Calidad:* se han incorporado pruebas unitarias y funcionales a partir del sprint 3.
-
 ---
 
 ## 1. Lista de problemas de revisión
 
-Severidad: G = grave (10), M = moderado (3), L = leve (1). Todos los problemas están en estado **Abierto**.
+Severidad: G = grave, M = moderado, L = leve. Todos los problemas están en estado **Abierto**.
 
 ### A. Historias de usuario
 
@@ -439,5 +423,3 @@ Las acciones de mejora no tienen persona asignada, fecha ni forma de comprobar s
 El proyecto no está mal ejecutado: hay entregas reales, pruebas y buena autocrítica en las retrospectivas. Los problemas son de documentación, estimación y planificación, y se pueden corregir sin rehacer el producto. Si el grupo prefiere una decisión menos dura, **aceptar con cambios** también se podría defender, siempre que se cierren primero los graves.
 
 **Seguimiento:** se propone revisar de nuevo los 8 graves y la actualización del backlog antes de empezar el Sprint 4.
-
-*Nota: la guía de la asignatura no incluye la rúbrica ni el formato oficial de entrega de la revisión entre grupos. Si el profesor define un formato propio, ese prevalece.*
