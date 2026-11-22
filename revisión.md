@@ -26,9 +26,6 @@ Severidad: G = grave, M = moderado, L = leve. Todos los problemas están en esta
 |---|---|---|---|---|---|
 | HU-01 | Tamaño y prioridad incoherentes entre historias y tabla final | Consistente / priorizada | G | Mantener una única fuente. Revisar las 35 historias discordantes. Añadir 4.6 y 4.7 a la tabla | Abierto |
 | HU-02 | Mismo ID con distinta historia o criterios entre backlog y planificaciones | Consistente / trazable | G | Fijar un backlog maestro con IDs inmutables y un historial de cambios. Corregir H3.2 y H2.4 | Abierto |
-| HU-03 | Faltan requisitos no funcionales | Completa (RNF) | G | Añadir RNF medibles: rendimiento, seguridad, protección de datos, imágenes, asistente | Abierto |
-| HU-04 | Dependencia no declarada entre 1.3 y 8.1 | Independiente / prioridad coherente | G | Declarar la dependencia. Dar a 8.1 prioridad ≥ 1.3, o dividir 1.3 | Abierto |
-| HU-05 | 1.12 y 1.13 describen el modelo de datos | Sin detalles de diseño / valor | M | Eliminarlas e integrar sus criterios en 1.4 y 1.5 (en el sprint 2 ya se fusionaron en H1.12) | Abierto |
 | HU-06 | Historias solapadas | Independientes (sin duplicidad) | M | Fusionar o delimitar: 1.6/5.4, 2.5/10.1, 9.1/9.3, 1.2/11.1/11.2, 3.1/3.2, 5.2/7.3/7.4, 1.10/10.5/10.8 | Abierto |
 | HU-07 | Estados de una obra sin definir | Completa / no ambigua | M | Definir la tabla de estados por tipo de obra (incluyendo "en curso" y "abandonado") | Abierto |
 | HU-08 | Ficha técnica sin campos concretos | Verificable | M | Especificar los campos por tipo de obra | Abierto |
@@ -37,14 +34,11 @@ Severidad: G = grave, M = moderado, L = leve. Todos los problemas están en esta
 | HU-11 | Criterios de búsqueda y recomendación no verificables | Verificable | M | Definir relevancia, similitud, efecto de las valoraciones y métrica de tendencia | Abierto |
 | HU-12 | Criterios contradictorios entre historias relacionadas | Consistente | M | Alinear 2.6 con 1.6 (descripción de lista). Resolver en 3.2 "completa" frente a "tres más relevantes" | Abierto |
 | HU-13 | Gestión de cuenta incompleta (registro, sesión, eliminación) | Completa / no ambigua | M | Añadir en 6.1 contraseña y usuario. Concretar sesión, caducidad y cierre de sesión. Definir el alcance del borrado en 4.7 | Abierto |
-| HU-14 | Notificaciones sin historia propia y con criterio incoherente | Consistente / completa | M | Crear una historia del sistema de notificaciones. Corregir "valoraciones recibidas" y añadir los "me gusta" | Abierto |
 | HU-15 | Modelo social y de privacidad confuso | Consistente | M | Definir un único modelo de relación (seguir/amigo) y de visibilidad | Abierto |
 | HU-16 | Roles y moderación sin historias | Completa | M | Añadir historias de asignación de roles y de gestión de reportes | Abierto |
-| HU-17 | Gamificación sin datos concretos | Verificable | M | Listar insignias, actividades, puntos y umbrales | Abierto |
 | HU-18 | Asistente inteligente no verificable | Verificable / completa | M | Criterios medibles, casos sin resultado y RNF de la IA | Abierto |
 | HU-19 | Historias demasiado grandes y justificaciones INVEST contradictorias | Pequeña (INVEST-S) / estimable | M | Dividir las historias grandes en entregables cerrables en un sprint | Abierto |
 | HU-20 | Criterios ambiguos o no medibles | No ambigua / verificable | L | Sustituir "correctamente", "suficiente", "cuando corresponda" por valores concretos | Abierto |
-| HU-21 | Falta glosario o modelo del dominio | Hay glosario | L | Añadir un glosario de términos | Abierto |
 
 ### B. Gestión de riesgos
 
@@ -54,7 +48,6 @@ Severidad: G = grave, M = moderado, L = leve. Todos los problemas están en esta
 | RG-02 | Sin responsable, fechas ni historial por riesgo | Responsable y seguimiento periódico / lista actualizada | M | Añadir responsable, fecha de revisión y registro de cambios de probabilidad e impacto | Abierto |
 | RG-03 | Sin decisión evitar, controlar, asumir o transferir | Decisión por riesgo | M | Indicar la estrategia elegida por riesgo y su coste en tiempo | Abierto |
 | RG-04 | Supervisión y gestión sin disparadores medibles y sin evidencia | Reducción, supervisión y gestión (contingencia + disparador) | M | Definir umbrales y registrar la supervisión en los daily | Abierto |
-| RG-05 | Riesgos relevantes no identificados | Identificación (Top 10 de Boehm) | M | Añadir cambios de requisitos, seguridad, servicios externos y curva tecnológica | Abierto |
 | RG-06 | Escala sin definir y valoraciones no justificadas | Probabilidad × consecuencia con criterio / priorización explícita | M | Definir los niveles y fijar una línea de corte. Revisar R12, R8 y R10 | Abierto |
 | RG-07 | Inconsistencias menores con otros documentos de la wiki | Consistente | L | Alinear R10 y R8 con la retrospectiva y los daily | Abierto |
 
@@ -65,22 +58,17 @@ Severidad: G = grave, M = moderado, L = leve. Todos los problemas están en esta
 | EM-01 | No hay estimación cuantitativa de esfuerzo | Tamaño con VE, esfuerzo = tamaño / productividad | G | Estimar en horas, personas-día o puntos, con productividad explícita | Abierto |
 | EM-02 | Tallas sin definición ni calibración | Estimación con datos históricos | M | Definir cada talla (en horas) y recalibrarla con los sprints hechos | Abierto |
 | EM-03 | Sin datos históricos, velocidad ni reestimación | Datos históricos / estimaciones actualizadas | M | Registrar historias y esfuerzo planificado frente a real por sprint | Abierto |
-| EM-04 | Sin contraste de técnicas ni escenarios mejor y peor caso | Varias técnicas con variación ≤ 20 % | M | Triangular con una segunda técnica y añadir un margen | Abierto |
-| EM-05 | Ámbito y recursos sin definir | Ámbito y recursos descritos | M | Documentar alcance del MVP, capacidad por persona, herramientas y servicios externos | Abierto |
 | EM-06 | Métricas de producto y proceso ausentes | Métricas del software | M | Fijar un conjunto mínimo de métricas con valores objetivo | Abierto |
 
 ### D. Planificación
 
 | ID | Nombre | Criterio incumplido | Sev. | Acción propuesta | Estado |
 |---|---|---|---|---|---|
-| PL-01 | No existe plan de proyecto ni plan de fase | Plan de fase (hitos, personal) / plan de proyecto (Pressman, IEEE 1058) | G | Redactar un plan de fase de 2-3 páginas con fechas de sprint, hitos y entrega final | Abierto |
 | PL-02 | Sprint 4 sobredimensionado | Plan abarcable / compromiso ajustado a la capacidad | G | Recortar el compromiso según la velocidad real y dejar un colchón | Abierto |
 | PL-03 | Acciones de la retrospectiva del sprint 3 no aplicadas al sprint 4 | Seguimiento de mejora | M | Incorporar al plan contingencia, división de historias grandes y dependencias | Abierto |
-| PL-04 | Dependencias del sprint 4 sin planificar | Dependencias identificadas / historias terminables | M | Planificar el sistema de notificaciones y decidir qué hacer con "solo amigos" | Abierto |
 | PL-05 | Objetivos poco medibles y definición de hecho ausente en los sprints 3 y 4 | Objetivos medibles y criterios de éxito | M | Definir un objetivo evaluable y recuperar la definición de hecho | Abierto |
 | PL-06 | Sprint 4 inconsistente con el backlog y con las reviews | Consistente / trazable | M | Alinear alcance, historias y criterios con el backlog y los resultados reales | Abierto |
 | PL-07 | Las reviews no reconcilian lo planificado con lo entregado | Seguimiento: progreso real frente a planificado | M | Hacer una tabla por sprint de historias planificadas, hechas y parciales | Abierto |
-| PL-08 | Daily irregulares y sin impedimentos | Seguimiento y supervisión | M | Añadir impedimentos, responsable y avance frente al plan. Registrar los daily con fecha | Abierto |
 | PL-09 | Acciones de retrospectiva sin responsable, fecha ni indicador | Mejora del proceso | M | Asignar responsable, fecha e indicador a cada acción | Abierto |
 
 ---
@@ -114,30 +102,6 @@ El backlog y las planificaciones de sprint usan los mismos identificadores para 
 - **H4.2, H4.4 y H4.5:** en el Sprint 3 tienen criterios distintos a los del backlog. En H4.2 aparece "la imagen aparece junto a mis publicaciones", en H4.4 "cumple las restricciones de tamaño definidas" y H4.5 no incluye "cambios de estado".
 
 Hay dos fuentes de verdad, así que no se puede trazar qué historia está hecha ni qué pruebas le corresponden. Un ejemplo es que H4.5 se da por cerrada en el Sprint 3 y se replanifica en el Sprint 4 con "cambios de estado".
-
-### HU-03 (G) · Faltan requisitos no funcionales
-
-El backlog solo tiene tres valores medibles (200 palabras, actualización diaria y 24 h). No hay requisitos de:
-
-- Rendimiento: tiempos de búsqueda, de autocompletado o de carga. Se planifican pruebas con Lighthouse sin ningún valor objetivo.
-- Seguridad: contraseñas, control de acceso y protección frente a inyección. El 18/11 hubo que "escapar los textos mostrados en el HTML", lo que indica que este requisito no estaba definido antes.
-- Protección de datos personales: 1.11 y 4.7.
-- Formato y tamaño de imágenes: H4.4 exige "restricciones de tamaño definidas" sin que existan.
-- Compatibilidad y disponibilidad.
-
-La checklist exige que las historias cubran los RNF.
-
-### HU-04 (G) · Dependencia entre 1.3 y 8.1
-
-1.3 dice ser independiente, pero sus criterios 2 y 4 ("queda pendiente de validación", "consultar el estado de validación") solo tienen sentido si existe 8.1. Además, 1.3 tiene prioridad media y 8.1 es alta en su texto y baja en la tabla.
-
-El problema ya se ha materializado: la Sprint Review 3 dice que H8.1 "no estaba planificada pero era necesaria para la H1.3". La retrospectiva confirma que consumió tiempo de la Persona 4. El backlog sigue sin reflejar la dependencia.
-
-### HU-05 (M) · 1.12 y 1.13 describen el modelo de datos
-
-"Quiero que mis valoraciones estén asociadas a mi cuenta" es un detalle de implementación, no valor de usuario. Sus criterios 3 y 4 repiten los de 1.4, y lo mismo pasa entre 1.13 y 1.5.
-
-Además, su INVEST admite que requieren 1.4 y 1.5, y el tamaño es "mediano" en el texto y "muy pequeño" en la tabla. El Sprint 2 ya las fusionó en H1.12, pero el backlog no se actualizó.
 
 ### HU-06 (M) · Historias solapadas
 
@@ -196,12 +160,6 @@ Si no se puede diseñar una prueba, el requisito es problemático.
 - **Cierre de sesión:** no tiene historia. El daily del 25/10 muestra que se implementaron protección de contraseñas, cierre de sesión, sesión persistente y bloqueo de cuentas sin verificar, comportamientos que no están en ningún criterio.
 - **4.7:** "todos los datos asociados dejan de estar disponibles" no aclara qué pasa con reseñas, comentarios y listas públicas que ven otros usuarios, ni si es borrado o anonimización. Tampoco fija plazos ni dice cómo se relaciona con la exportación 1.11.
 
-### HU-14 (M) · Notificaciones sin historia propia y con criterio incoherente
-
-En 5.2, "notificaciones por valoraciones recibidas" no encaja con 1.4, donde la valoración es el juicio personal del usuario sobre una obra y nadie "recibe" valoraciones. Los "me gusta" (7.4) no están en 5.2, pero 7.4 ya promete la notificación en su criterio 4, igual que 7.3 y 8.1.
-
-Ninguna historia define el sistema de notificaciones que estas tres necesitan (ver PL-04).
-
 ### HU-15 (M) · Modelo social y de privacidad confuso
 
 - 5.3 ofrece "solo para amigos", que depende de 7.2, mientras 7.1 introduce "seguir" sin explicar cómo conviven ambas relaciones.
@@ -222,8 +180,6 @@ En 9.1 no se listan las "diez insignias predefinidas" ni sus requisitos. En 9.2 
 
 Criterios como "el asistente interpreta la petición" (10.3), "compara las opciones" (10.7) o "géneros poco frecuentes" (10.6) no se pueden comprobar. No se define qué hacer si la consulta es ambigua, no tiene relación con obras o no hay resultados (solo 10.1 lo menciona, de forma vaga).
 
-Faltan RNF: tiempo de respuesta, límites de uso, idioma y qué datos del usuario se envían al servicio de IA. Además, el criterio 3 de 10.1 se repite en 10.3 y el ejemplo 3 de 10.3 (un libro parecido a *El Hobbit*) se solapa con 10.2.
-
 ### HU-19 (M) · Historias demasiado grandes y justificaciones contradictorias
 
 La tabla marca como "Muy grande" 2.1, 2.5, 10.1, 10.3, 10.4, 10.6 y 10.9, que no caben en una iteración de 2 a 6 semanas. En 1.2, 1.3, 1.8 y 1.10 el tamaño dice "grande" pero el criterio S de INVEST afirma que son "lo suficientemente pequeñas". 11.1 admite que "podría dividirse".
@@ -239,10 +195,6 @@ La experiencia lo confirma: en el Sprint 3 las tres historias grandes (H1.3, H1.
 - **4.5:** "cuando corresponda" e "información suficiente".
 - **5.1:** "categorías configurables" sin nombrarlas. Sus criterios 3 y 4 (guardado automático y persistencia) se solapan.
 
-### HU-21 (L) · Falta un glosario
-
-En el archivo revisado no hay glosario ni modelo del dominio. Términos como obra, ficha técnica, creador, lista, estado, progreso, valoración y reseña se usan sin definir.
-
 ## B. Gestión de riesgos
 
 ### RG-01 (G) · Riesgos críticos materializados sin medidas efectivas
@@ -256,7 +208,7 @@ La guía exige que no queden riesgos altos o intolerables sin tratar y que la el
 
 ### RG-02 (M) · Sin responsable, fechas ni historial
 
-Ningún riesgo tiene responsable asignado. No hay fechas de revisión ni registro de cambios: el documento cuenta en prosa que se subieron o bajaron probabilidades, pero la tabla solo muestra los valores actuales. El apartado 4 ("Planificación temporal") describe una supervisión continua sin calendario.
+Ningún riesgo tiene responsable asignado. No hay fechas de revisión ni registro de cambios: el documento cuenta que se subieron o bajaron probabilidades, pero la tabla solo muestra los valores actuales. El apartado 4 ("Planificación temporal") describe una supervisión continua sin calendario.
 
 ### RG-03 (M) · Sin decisión por riesgo
 
@@ -272,15 +224,6 @@ Casi todas las medidas son genéricas y no tienen umbral:
 - R7: "preguntar en cada daily si alguien tiene problemas de recursos".
 
 Además, la supervisión no está evidenciada: ninguno de los 16 daily recoge impedimentos y el problema del portátil no aparece en ninguno.
-
-### RG-05 (M) · Riesgos relevantes no identificados
-
-- **Cambios de requisitos** (Top 10 de Boehm): los criterios de las historias cambian entre documentos (HU-02, HU-09).
-- **Seguridad:** el 18/11 se encontró una vulnerabilidad de inyección de código, y R12 solo cubre permisos.
-- **Servicios externos:** base de datos compartida en Neon (el 23/10 el puerto 5432 estaba bloqueado en la red Wi-Fi), almacenamiento de imágenes, correo de verificación y APIs del catálogo (la importación automática se planificó y no se hizo).
-- **Curva tecnológica:** Spring Boot, JPA y PostgreSQL eran nuevos para el equipo (retrospectiva 1), lo que corresponde a "tecnologías desconocidas" de la teoría.
-
-La exclusión de los riesgos de negocio está justificada para un proyecto académico.
 
 ### RG-06 (M) · Escala sin definir y valoraciones no justificadas
 
@@ -312,10 +255,6 @@ La escala no se corresponde con ninguna unidad de esfuerzo, y el backlog y su ta
 
 Tras tres sprints no hay velocidad registrada. Solo el Sprint 3 cuantifica lo planificado y lo entregado (7 de 10 completas, 2 parciales y 1 sin terminar). En el Sprint 2 la Review no informa de 11 de las 13 historias planificadas. No se reestima el backlog tras cada sprint y el Sprint 4 no se apoya en el rendimiento anterior.
 
-### EM-04 (M) · Sin contraste de técnicas ni escenarios
-
-Hay una única técnica (juicio cualitativo por talla). No hay valores optimista, probable y pesimista, ni escenarios de mejor y peor caso, ni margen para incidencias. La guía exige contrastar varias técnicas con variación ≤ 20 %, algo que aquí no se puede ni comprobar. Los imprevistos del Sprint 1 (configurar la base de datos) y del Sprint 3 (equipo no disponible) no tenían colchón.
-
 ### EM-05 (M) · Ámbito y recursos sin definir
 
 No hay un documento con el alcance del MVP: el Sprint 2 lo declara "producto mínimo viable" y el Sprint 4 busca "la plataforma prácticamente terminada" sin definir qué es eso. Tampoco se describen los recursos:
@@ -339,19 +278,6 @@ Un conjunto mínimo razonable sería velocidad, historias completadas, defectos 
 
 ## D. Planificación
 
-### PL-01 (G) · No existe plan de proyecto ni plan de fase
-
-La wiki solo tiene documentos de sprint. Faltan:
-
-- **Fechas:** ninguna planificación tiene fecha de inicio o fin (solo "semana 1, días 1-2").
-- **Número de sprints:** el Sprint 4 habla del "último sprint", lo que implica cinco, pero nunca se indica.
-- **Hito final:** fecha de entrega.
-- **Perfil de personal y roles:** "Persona 1 a 5" sin responsabilidades; tampoco hay Scrum Master ni Product Owner.
-- **Secciones de plan de proyecto:** las de Pressman o IEEE 1058 (ámbito, estimaciones, riesgos, recursos, seguimiento de calidad y cambios, historial de cambios) no están reunidas en ningún documento.
-- **Plan de gestión de configuración:** se mencionan ramas, pero no hay estrategia.
-
-La guía pide un plan de fase de 2-3 páginas con hitos principales y perfil de personal.
-
 ### PL-02 (G) · Sprint 4 sobredimensionado
 
 El plan toca 14 historias (11 listadas más H2.4, H3.3 y H1.3 en el reparto), más la mejora visual, y declara 12 como terminadas. El Sprint 3 cerró 7 de 10 con una persona sin poder programar.
@@ -371,14 +297,6 @@ La retrospectiva del Sprint 3 ya había marcado "ajustar el compromiso" como acc
 - **Cronograma completo con hitos:** se incluye, pero es genérico (diseño, backend, frontend, testing) y no revisa los criterios en cada daily.
 - **Cerrar primero lo pendiente:** se incluye H1.3, H1.8 y H8.1, pero se añaden muchas historias nuevas.
 - **Ajustar compromiso:** no se hace (PL-02).
-
-### PL-04 (M) · Dependencias del Sprint 4 sin planificar
-
-- **Notificaciones:** H7.3, H7.4 y H8.1 necesitan notificar al autor, pero ninguna historia ni tarea del sprint crea ese mecanismo (5.1 y 5.2 no están planificadas).
-- **"Solo amigos":** H5.3 lo exige, pero depende de H7.2 (solicitudes de amistad), que no está en el sprint y es de prioridad baja. H7.1 (seguir), que sí está, no equivale a "amigos".
-- **H5.3 y H7.1:** las desarrollan personas distintas sin coordinación declarada.
-
-Con esto, H5.3, H7.3, H7.4 y H8.1 no pueden cumplir sus criterios, y el "resultado esperado" del sprint es inalcanzable tal y como está escrito. R11 dice que las dependencias se anotan al planificar, pero el plan no lo hace.
 
 ### PL-05 (M) · Objetivos poco medibles y definición de hecho ausente
 
@@ -403,12 +321,6 @@ El "Resultado esperado" del Sprint 4 lista H1.1 (que no está en el alcance y se
 - **Sprint 2:** la Review da como completadas H1.4, H1.5 y H2.2, que son del Sprint 1. De las 13 historias planificadas solo nombra explícitamente H1.1 y, de forma parcial, H11.1. No informa de H6.1, H6.2, H3.2, H4.1, H1.6, H1.7, H1.9, H1.12, H2.3, H2.4 y H2.9, aunque los daily muestran que se trabajaron (25/10, 26/10, 28/10).
 - **Sprint 3:** la Review dice que no se avanzó en Intro, obras recientes, géneros, estrellas, avatar, logotipo y rendimiento, pero el daily del 18/11 los lista como hechos. Sin fechas de sprint no se sabe a qué sprint pertenece ese daily. Además, la Review declara H4.2 y H4.4 completas "con todos sus criterios" sin mencionar "aparece junto a mis publicaciones" ni "restricciones de tamaño".
 - **Retrospectiva 2:** dice que se completó "la mayor parte de los objetivos", pero la Review 2 deja pendiente casi toda la mejora de interfaz.
-
-### PL-08 (M) · Daily irregulares y sin impedimentos
-
-Hay 16 entradas en 43 días (06/10 a 18/11) con huecos del 18 al 23/10, del 28/10 al 07/11 (10 días) y del 14 al 18/11. La retrospectiva 3 añade que no hay registro entre el 9 y el 13/11.
-
-El formato solo tiene "¿Qué hemos hecho?" y "¿Qué vamos a hacer?". No incluye impedimentos, responsable ni comparación con el plan. Por eso los riesgos R1 y R7 nunca aparecen en un daily, aunque el plan de riesgos dice que se supervisan allí (RG-04).
 
 ### PL-09 (M) · Acciones de retrospectiva sin responsable, fecha ni indicador
 
